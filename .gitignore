@@ -1,0 +1,18 @@
+# Ignore YOLO training outputs
+runs/
+weights/
+
+# Ignore model files
+*.pt
+
+# Ignore dataset images
+*.jpg
+*.png
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.env
